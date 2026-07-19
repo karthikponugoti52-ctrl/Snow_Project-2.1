@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true" db_object_id="738bebe7474603103fc8270e316d43ad" extends="task" label="Device Request" max_length="40" name="x_2117055_tech_w_0_device_request" type="collection">
+        <element label="Device Description" max_length="40" name="device_description" read_only="true" read_only_option="display_read_only" type="string"/>
+        <element label="Warranty Expiration" max_length="255" name="warranty_expiration" read_only="true" read_only_option="display_read_only" type="glide_date"/>
+        <element label="Company" max_length="32" name="request_company" reference="core_company" type="reference"/>
+        <element label="Requester Name" mandatory="true" max_length="32" name="requester_name" reference="sys_user" type="reference"/>
+        <element label="Quantity" max_length="40" name="quantity" type="string"/>
+        <element label="Delivery Date" max_length="255" name="delivery_date" type="glide_date"/>
+        <element label="Device Name" mandatory="true" max_length="32" name="device_name" reference="x_2117055_tech_w_0_ai_devices" type="reference"/>
+        <element label="Price" max_length="40" name="price" read_only="true" read_only_option="display_read_only" type="string"/>
+        <element label="Model" max_length="40" name="model" read_only="true" read_only_option="display_read_only" type="string"/>
+    </element>
+</database>
