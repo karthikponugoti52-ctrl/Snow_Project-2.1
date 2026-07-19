@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_choice action="INSERT_OR_UPDATE" field="device_category" table="x_2117055_tech_w_0_ai_devices" version="3">
+        <sys_choice_set action="INSERT_OR_UPDATE">
+            <element>device_category</element>
+            <name>x_2117055_tech_w_0_ai_devices</name>
+            <sys_class_name>sys_choice_set</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-07-19 14:23:00</sys_created_on>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>device_category</sys_name>
+            <sys_package display_value="Tech with Prem" source="x_2117055_tech_w_0">e92a6b27474603103fc8270e316d4385</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="Tech with Prem">e92a6b27474603103fc8270e316d4385</sys_scope>
+            <sys_update_name>sys_choice_x_2117055_tech_w_0_ai_devices_device_category</sys_update_name>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-07-19 14:23:00</sys_updated_on>
+        </sys_choice_set>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>device_category</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>AR Glasses</label>
+            <language>en</language>
+            <name>x_2117055_tech_w_0_ai_devices</name>
+            <sequence/>
+            <synonyms/>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-07-19 14:24:37</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-07-19 14:24:37</sys_updated_on>
+            <value>ar_glasses</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>device_category</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Environmental Sensor</label>
+            <language>en</language>
+            <name>x_2117055_tech_w_0_ai_devices</name>
+            <sequence/>
+            <synonyms/>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-07-19 14:28:18</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-07-19 14:28:18</sys_updated_on>
+            <value>environmental_sensor</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>device_category</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Safety Drone</label>
+            <language>en</language>
+            <name>x_2117055_tech_w_0_ai_devices</name>
+            <sequence/>
+            <synonyms/>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-07-19 14:23:00</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-07-19 14:23:00</sys_updated_on>
+            <value>safety_drone</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>device_category</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Smart Hat</label>
+            <language>en</language>
+            <name>x_2117055_tech_w_0_ai_devices</name>
+            <sequence/>
+            <synonyms/>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-07-19 14:27:03</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-07-19 14:27:03</sys_updated_on>
+            <value>smart_hat</value>
+        </sys_choice>
+    </sys_choice>
+</record_update>

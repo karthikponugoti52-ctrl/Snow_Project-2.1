@@ -1,0 +1,141 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_ui_section caption="" section_id="dc9b2fe7474603103fc8270e316d436a" sys_domain="global" table="x_2117055_tech_w_0_device_request" version="3" view="">
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>number</element>
+            <position>0</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-07-19 16:00:11</sys_created_on>
+            <sys_id>fdeec8ff474a03103fc8270e316d4323</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="NULL" display_value="" name="x_2117055_tech_w_0_device_request" sys_domain="global" view="Default view">dc9b2fe7474603103fc8270e316d436a</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-07-19 16:00:11</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>device_name</element>
+            <position>1</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-07-19 16:00:11</sys_created_on>
+            <sys_id>7deec8ff474a03103fc8270e316d4324</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="NULL" display_value="" name="x_2117055_tech_w_0_device_request" sys_domain="global" view="Default view">dc9b2fe7474603103fc8270e316d436a</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-07-19 16:00:11</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>requester_name</element>
+            <position>2</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-07-19 16:00:11</sys_created_on>
+            <sys_id>f9eec8ff474a03103fc8270e316d4325</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="NULL" display_value="" name="x_2117055_tech_w_0_device_request" sys_domain="global" view="Default view">dc9b2fe7474603103fc8270e316d436a</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-07-19 16:00:11</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>request_company</element>
+            <position>3</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-07-19 16:00:11</sys_created_on>
+            <sys_id>79eec8ff474a03103fc8270e316d4326</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="NULL" display_value="" name="x_2117055_tech_w_0_device_request" sys_domain="global" view="Default view">dc9b2fe7474603103fc8270e316d436a</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-07-19 16:00:11</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>quantity</element>
+            <position>4</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-07-19 16:00:11</sys_created_on>
+            <sys_id>f5eec8ff474a03103fc8270e316d4327</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="NULL" display_value="" name="x_2117055_tech_w_0_device_request" sys_domain="global" view="Default view">dc9b2fe7474603103fc8270e316d436a</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-07-19 16:00:11</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>delivery_date</element>
+            <position>5</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-07-19 16:00:11</sys_created_on>
+            <sys_id>75eec8ff474a03103fc8270e316d4328</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="NULL" display_value="" name="x_2117055_tech_w_0_device_request" sys_domain="global" view="Default view">dc9b2fe7474603103fc8270e316d436a</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-07-19 16:00:11</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>.split</element>
+            <position>6</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-07-19 16:00:11</sys_created_on>
+            <sys_id>f1eec8ff474a03103fc8270e316d4329</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="NULL" display_value="" name="x_2117055_tech_w_0_device_request" sys_domain="global" view="Default view">dc9b2fe7474603103fc8270e316d436a</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-07-19 16:00:11</sys_updated_on>
+            <sys_user/>
+            <type>.split</type>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>state</element>
+            <position>7</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-07-19 16:00:11</sys_created_on>
+            <sys_id>71eec8ff474a03103fc8270e316d432a</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="NULL" display_value="" name="x_2117055_tech_w_0_device_request" sys_domain="global" view="Default view">dc9b2fe7474603103fc8270e316d436a</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-07-19 16:00:11</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_section action="INSERT_OR_UPDATE">
+            <caption/>
+            <header>false</header>
+            <name>x_2117055_tech_w_0_device_request</name>
+            <roles/>
+            <sys_class_name>sys_ui_section</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-07-19 13:25:49</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>dc9b2fe7474603103fc8270e316d436a</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>x_2117055_tech_w_0_device_request</sys_name>
+            <sys_overrides/>
+            <sys_package display_value="Tech with Prem" source="x_2117055_tech_w_0">e92a6b27474603103fc8270e316d4385</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="Tech with Prem">e92a6b27474603103fc8270e316d4385</sys_scope>
+            <sys_update_name>sys_ui_section_dc9b2fe7474603103fc8270e316d436a</sys_update_name>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-07-19 13:25:49</sys_updated_on>
+            <sys_user/>
+            <title>true</title>
+            <view display_value="Default view" name="NULL">Default view</view>
+            <view_name/>
+        </sys_ui_section>
+    </sys_ui_section>
+</record_update>
